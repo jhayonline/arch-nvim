@@ -1,0 +1,1 @@
+/home/jhayonline/.config/omarchy/current/theme/neovim.lua
