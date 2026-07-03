@@ -4,9 +4,9 @@
 vim.opt.relativenumber = true
 
 -- Use spaces instead of tabs
-vim.opt.expandtab = true   -- Convert tabs to spaces
-vim.opt.tabstop = 2        -- Number of spaces a tab counts for
-vim.opt.shiftwidth = 2     -- Number of spaces for auto-indent
-vim.opt.softtabstop = 2    -- Number of spaces for tab in insert mode
-vim.opt.autoindent = true  -- Copy indent from current line
+vim.opt.expandtab = true -- Convert tabs to spaces
+vim.opt.tabstop = 2 -- Number of spaces a tab counts for
+vim.opt.shiftwidth = 2 -- Number of spaces for auto-indent
+vim.opt.softtabstop = 2 -- Number of spaces for tab in insert mode
+vim.opt.autoindent = true -- Copy indent from current line
 vim.opt.smartindent = true -- Smart auto-indenting
